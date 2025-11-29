@@ -1,0 +1,15 @@
+title,author,genre,length,pages,booktype
+"Rolling Stone","J.K. Rowling","Sci-FI",N/A,1200,printedBook
+"Hobbit","R.Tolkien","Drama",90.0,N/A,audioBook
+"Prejudice","J.Austen","Sci-FI",N/A,320,printedBook
+"Rolling Stone","J.K. Rowling","Sci-FI",N/A,1200,printedBook
+"Hobbit","R.Tolkien","Romance",90.0,N/A,audioBook
+"Prejudice","J.Austen","Sci-FI",N/A,320,printedBook
+"Rolling Stone","J.K. Rowling","Romance",N/A,1200,printedBook
+"Hobbit","R.Tolkien","Anime",90.0,N/A,audioBook
+"Prejudice","J.Austen","Drama",N/A,320,printedBook
+"r","umi","friction",N/A,560,printedBook
+"dodo","ani","comedy",N/A,890,printedBook
+"fufu","ana","friction",250.0,N/A,audioBook
+"Frozen","ani","Drama",N/A,780,printedBook
+"blood","Rakesh","Comedy",370.0,N/A,audioBook
